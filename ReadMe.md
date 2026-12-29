@@ -1,23 +1,21 @@
-# Hi there, I'm Marco Braggion 👋
+# Hi, I'm Marco Braggion 👋
 
-Welcome to my GitHub space! I'm a dedicated Front-End Developer with a passion for crafting engaging web experiences.
+I'm a front-end developer and UI/UX designer based in Milan. I design interfaces and write the code behind them.
 
-## About Me
+I started out in graphic design in 2013 and moved into software development in 2024. Today I work at Ation Tech on automation software for broadcasters, from the screens in Figma to the front end in Vue.
 
-- 🖥️ I specialize in **Web Development**, particularly in the front-end realm.
-- 💡 I’m passionate about building intuitive, user-friendly interfaces.
-- 🌐 You can find my personal portfolio website [here](https://marcobraggion.com).
+### What I work with
 
-## I'm Looking For
+- **Front end:** JavaScript, React, Vue, CSS
+- **Back end, when a feature needs it:** Go, Node.js, PHP
+- **Design:** Figma, Illustrator, Photoshop
 
-- 🤝 Collaborative projects in **Web Development**. I'm always on the lookout for innovative and challenging projects to contribute to.
-- 🌱 Opportunities to grow and hone my skills in modern web technologies.
+### Worth a look
 
-## Let's Connect
+- **[marcobraggion.com](https://marcobraggion.com)**: my portfolio. I drew the characters, designed the pages and built them in React ([code](https://github.com/marcoates/MB-website)).
+- **[ysbr.it](https://www.ysbr.it)**: website for a sports and music community, in React. I designed the logo too.
+- **[JAT](https://marcoates.github.io/JAT-Job-Application-Tracker/)**: a job application tracker, front-end demo in React ([code](https://github.com/marcoates/JAT-Job-Application-Tracker)).
 
-- If you're interested in collaborating or if you have a project in mind, feel free to reach out!
-- My inbox is always open. Whether for a project, a question, or just a hello, don't hesitate to connect with me.
+### Get in touch
 
-Thank you for stopping by, and I look forward to crossing paths with you!
-
-
+[Website](https://marcobraggion.com) · [LinkedIn](https://linkedin.com/in/marco-braggion) · [Email](mailto:marco.braggion92@gmail.com)
